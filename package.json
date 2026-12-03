@@ -1,0 +1,21 @@
+{
+  "name": "vieuxpressoir-feeds",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Flux Google Shopping et Meta de Château Le Vieux Pressoir (Shopify Admin API → XML statique → GitHub Pages).",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "generate": "tsx src/index.ts",
+    "build": "tsx src/index.ts",
+    "start": "tsx src/index.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  }
+}
