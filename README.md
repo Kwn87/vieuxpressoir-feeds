@@ -1,7 +1,7 @@
 # vieuxpressoir-feeds
 
 Générateur des flux **Google Shopping** et **Meta** de Château Le Vieux Pressoir.
-Il lit les produits actifs dans l'**Admin API Shopify** (boutique `1asz13-9h`),
+Il lit les produits actifs dans l'**Admin API Shopify** de la boutique,
 écrit des fichiers XML statiques dans `public/`, et une tâche **GitHub Actions**
 quotidienne les publie sur **GitHub Pages** à des adresses fixes. Pas de serveur,
 pas de base de données : un script qui tourne puis s'arrête.
@@ -69,7 +69,7 @@ npm run typecheck
 
 ## 3. Publication (GitHub Actions + Pages)
 
-1. Secrets du dépôt : `SHOPIFY_STORE_DOMAIN` (`1asz13-9h.myshopify.com`),
+1. Secrets du dépôt : `SHOPIFY_STORE_DOMAIN` (domaine `*.myshopify.com` de la boutique),
    `SHOPIFY_CLIENT_ID`, `SHOPIFY_CLIENT_SECRET`.
 2. Settings → Pages → Source = GitHub Actions.
 3. Actions → Generate product feeds → Run workflow. Ensuite chaque jour à 03:00 UTC.
